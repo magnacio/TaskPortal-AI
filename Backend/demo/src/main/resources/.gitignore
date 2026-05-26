@@ -1,0 +1,6 @@
+# Ignore all application.properties files
+src/main/resources/application.properties
+target/
+.mvn/
+.idea/
+*.class
